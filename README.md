@@ -3,7 +3,10 @@
 > **AAI-510 | Team 1 | University of San Diego**  
 > Multi-model machine learning analysis of NCR ride-booking data covering demand forecasting, cancellation prediction, customer segmentation, and time-series analysis.
 
-**Team Members:** Riyaz Khorasi · Prashant Khare · Nishchal P
+**Team Members:** 
+1. Riyaz Khorasi
+2. Prashant Khare
+3. Nishchal P
 
 ---
 
